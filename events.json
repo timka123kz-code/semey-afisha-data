@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T00:00+05:00",
+ "updated": "2026-11-30T07:02+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -222,126 +222,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "В Семее продолжается ремонт городских дорог",
-   "url": "https://t.me/semeynewskzz/9402",
-   "source": "@semeynewskzz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "f3614a8719ec",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-09-30",
-   "calendar_url": null
-  },
-  {
-   "title": "Семейдегі жаңа тұрғын үй жобасына $100 млн инвестиция салынады",
-   "url": "https://www.arnapress.kz/zhkh/242348-semeydegi-zha-a-t-r-yn-y-zhobasyna-100-mln-investiciya-salynady",
-   "source": "Arnapress",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "02d2a611c9d4",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-09-30",
-   "calendar_url": null
-  },
-  {
-   "title": "«Біз бүгін Семей қаласын одан әрі дамыту үшін өте маңызды инвестициялық жобалардың бірін бастағалы отырмыз. Қазіргі…",
-   "url": "https://t.me/abai_oblysynyn_akimdigi/41369",
-   "source": "@abai_oblysynyn_akimdigi",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://cdn4.telesco.pe/file/jKs-uYAe3udU5SRzvIszCn2LWlxfylz1mPwGvCYnvWWzpB82fYqQpwC-D3449a_p46CZOwEFRVgYoNGoOu3dSWz5HkoInY7Qox0sfvtXsoNuOGiSEX1nsm4zDIsCjPYreEXg8kVblKeTOlcg-DrpOgiPOSovMO5kzmRDmUsZHhdOkjcnxjh3W7NLXz5tdre-LyoPjf1XR0QuRRABuFPpLaaas1yZDrBXM5le5aeFFgMH3RHtPymvqU8mmGNdTz7xbPX8SZsTrdOWkRPC2zXhbDM7zxh26jeqQjAFoVYLl5H_XMBcU6glgdxZkptcPQlz8Cw5VOWFhvVKsL_kXCxCgQ.jpg",
-   "deadline": null,
-   "id": "31e501bdd329",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-09-30",
-   "calendar_url": null
-  },
-  {
-   "title": "В микрорайоне Карагайлы в Семее за счет иностранных инвестиций построят современный жилой комплекс",
-   "url": "https://t.me/abai_oblysynyn_akimdigi/41389",
-   "source": "@abai_oblysynyn_akimdigi",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "f5ec6329e683",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-09-30",
-   "calendar_url": null
-  },
-  {
-   "title": "В микрорайоне Карагайлы города Семей дан старт реализации крупного инвестиционного проекта по строительству…",
-   "url": "https://t.me/semeynewskzz/9404",
-   "source": "@semeynewskzz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "af8d48413044",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-09-30",
-   "calendar_url": null
-  },
-  {
-   "title": "В Семее продолжается ремонт дорог и благоустройство дворов",
-   "url": "https://t.me/semeynewskzz/9405",
-   "source": "@semeynewskzz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "ebf4ae277319",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-09-30",
    "calendar_url": null
   },
   {

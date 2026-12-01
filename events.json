@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T07:02+05:00",
+ "updated": "2026-12-01T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -222,26 +222,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "В Семее благоустраивают дворовые территории жилых домов",
-   "url": "https://t.me/semeynewskzz/9407",
-   "source": "@semeynewskzz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "60665fed35c4",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-01",
    "calendar_url": null
   },
   {

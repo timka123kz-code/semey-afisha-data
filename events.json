@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02T07:01+05:00",
+ "updated": "2026-12-02T19:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -162,6 +162,45 @@
    ],
    "added": "2026-12-01",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9F%D0%B0%D1%80%D0%BE%D0%B4%D0%B8%D1%81%D1%82%D1%8B&dates=20261209T150000Z%2F20261209T170000Z&details=https%3A%2F%2Fafisha.yandex.kz%2Fsemey%2Fstandup%2Fparodisty&location=%D0%9A%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D0%BD"
+  },
+  {
+   "title": "11 декабря 2026 года одновременно во всех городах Республики Казахстан пройдет 10-я юбилейная масштабная…",
+   "url": "https://t.me/semeynewskzz/9711",
+   "source": "@semeynewskzz",
+   "category": "анонс",
+   "day": "2026-12-11",
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://cdn4.telesco.pe/file/U7kSotQMA1619kHKqDu8Yn4Ms7T_uTeTPYN_aSZ1cXHnmVwneKH7R7HtRWMgZfrfeAuUlv7nH6ttk5bJvV1vuX0vcY1jFpyb-VMa88Ys01WVRmyqrl_qUy2MPxtcqN1Gmlx8uh0eIWwc4cmudTrm6-4nwQA35xC5Etkt4pg0XWGEeoCwvLpWnNQFtiWN4s0url2cJElZ0JQSFyAku8zUssHjqrArmCRvyOE8U0cUiDwNrvrwyPeufaTjYMwJulNebB17qLK5e6QsvAbBLpp_-zSH04VOGB2ZoMJh5fu1L7jjW8IE5-ardHcnTRiZ4MRuGzbxDkBjq7iDlnOw1xZ2Iw.jpg",
+   "deadline": null,
+   "id": "ba66d50e7460",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2026-12-02",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=11+%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F+2026+%D0%B3%D0%BE%D0%B4%D0%B0+%D0%BE%D0%B4%D0%BD%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE+%D0%B2%D0%BE+%D0%B2%D1%81%D0%B5%D1%85+%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%D1%85+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8+%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD+%D0%BF%D1%80%D0%BE%D0%B9%D0%B4%D0%B5%D1%82+10-%D1%8F+%D1%8E%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F+%D0%BC%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1%D0%BD%D0%B0%D1%8F%E2%80%A6&dates=20261211%2F20261212&details=https%3A%2F%2Ft.me%2Fsemeynewskzz%2F9711&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
+  },
+  {
+   "title": "2026 жылғы 11 желтоқсанда Қазақстанның барлық ірі қаласында «Халық заңгері» республикалық акциясы өтеді",
+   "url": "https://t.me/abaiaqparatkz/35104",
+   "source": "@abaiaqparatkz",
+   "category": "анонс",
+   "day": "2026-12-11",
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": "Бесплатно",
+   "image": "https://cdn4.telesco.pe/file/mToN0K--QAY3d3tk65E3v8iNnQMHbG2Lo4wD8sX5V7XDmzROS2TeKgc7PdwnMByLmiGrfjnLOnvkXY9ZxmSWAkRktfaePrjDHXu1s8ww5IytDsVul3Cu1i4OWlOYV3tjJLlPeZ3GQL4wbIFo7mS2r1Dp-m9JgLbj2CpI0ELlv59GP9SA1_naD1VKHM17zV5gQMIyyiomYhL_14zPESQ0rcCdJaM5lgYPMVyu4Dw0caSNpYOFgcVyOzc2jFYuFlaxaIwHbh4M14S8uy_ePU7-HLEZ2Rmk5mmNFf-zOitQ09Ikce8SpfO0ZWoCjDKdhybFbntXAKm2o_Oedi1i04rBVA.jpg",
+   "deadline": null,
+   "id": "d1af6b54bfe8",
+   "emoji": "📣",
+   "tags": [
+    "#бесплатно",
+    "#акция"
+   ],
+   "added": "2026-12-02",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=2026+%D0%B6%D1%8B%D0%BB%D2%93%D1%8B+11+%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D2%9B%D1%81%D0%B0%D0%BD%D0%B4%D0%B0+%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D2%A3+%D0%B1%D0%B0%D1%80%D0%BB%D1%8B%D2%9B+%D1%96%D1%80%D1%96+%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B%D0%BD%D0%B4%D0%B0+%C2%AB%D0%A5%D0%B0%D0%BB%D1%8B%D2%9B+%D0%B7%D0%B0%D2%A3%D0%B3%D0%B5%D1%80%D1%96%C2%BB+%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B+%D0%B0%D0%BA%D1%86%D0%B8%D1%8F%D1%81%D1%8B+%D3%A9%D1%82%D0%B5%D0%B4%D1%96&dates=20261211%2F20261212&details=https%3A%2F%2Ft.me%2Fabaiaqparatkz%2F35104&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
   },
   {
    "title": "Семейчанок приглашают на День открытых дверей в онкоцентр",
@@ -1547,6 +1586,27 @@
     "#город"
    ],
    "added": "2026-11-27",
+   "calendar_url": null
+  },
+  {
+   "title": "Юбилейная акция \"Народный юрист\": получить бесплатную правовую помощь приглашают семейчан",
+   "url": "https://www.arnapress.kz/obshchestvo/242716-yubileynaya-akciya-narodnyy-yurist-poluchit-besplatnuyu-pravovuyu-pomoshch-priglashayut-semeychan",
+   "source": "Arnapress",
+   "category": "анонс",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://arnapress.kz/storage/articles/converted/17962176997636176_w.jpg",
+   "deadline": null,
+   "id": "6a81729910a2",
+   "emoji": "📣",
+   "tags": [
+    "#бесплатно",
+    "#акция"
+   ],
+   "added": "2026-12-02",
    "calendar_url": null
   }
  ],

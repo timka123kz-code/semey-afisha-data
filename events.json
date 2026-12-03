@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03T07:01+05:00",
+ "updated": "2026-12-03T19:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -1607,6 +1607,26 @@
     "#акция"
    ],
    "added": "2026-12-02",
+   "calendar_url": null
+  },
+  {
+   "title": "АБАЙ ОБЛЫСЫНДА АЛТЫ СУ ҚОЙМАСЫ САЛЫНАДЫ",
+   "url": "https://semeytany.kz/31058/abay-oblysynda-alty-su-koymasy-salynady",
+   "source": "Семей таңы",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "a7e674f3a3bb",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-03",
    "calendar_url": null
   }
  ],

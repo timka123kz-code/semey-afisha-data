@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03T19:01+05:00",
+ "updated": "2026-12-04T19:02+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -201,6 +201,27 @@
    ],
    "added": "2026-12-02",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=2026+%D0%B6%D1%8B%D0%BB%D2%93%D1%8B+11+%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D2%9B%D1%81%D0%B0%D0%BD%D0%B4%D0%B0+%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D2%A3+%D0%B1%D0%B0%D1%80%D0%BB%D1%8B%D2%9B+%D1%96%D1%80%D1%96+%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B%D0%BD%D0%B4%D0%B0+%C2%AB%D0%A5%D0%B0%D0%BB%D1%8B%D2%9B+%D0%B7%D0%B0%D2%A3%D0%B3%D0%B5%D1%80%D1%96%C2%BB+%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B+%D0%B0%D0%BA%D1%86%D0%B8%D1%8F%D1%81%D1%8B+%D3%A9%D1%82%D0%B5%D0%B4%D1%96&dates=20261211%2F20261212&details=https%3A%2F%2Ft.me%2Fabaiaqparatkz%2F35104&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
+  },
+  {
+   "title": "Lol Marketing",
+   "url": "https://afisha.yandex.kz/semey/standup/lol-marketing",
+   "source": "Яндекс Афиша",
+   "category": "стендап",
+   "day": "2026-12-12",
+   "time": "19:00",
+   "place": "Semey hub",
+   "price": "от 2 000 тнг",
+   "extra": null,
+   "image": "https://avatars.mds.yandex.net/get-afishanew/5109582/9959653a78c633babb0a4ddc09a932ef/1200x628_wmark_tickets",
+   "deadline": null,
+   "id": "5551ea98d1c1",
+   "emoji": "😂",
+   "tags": [
+    "#стендап",
+    "#it"
+   ],
+   "added": "2026-12-04",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lol+Marketing&dates=20261212T140000Z%2F20261212T160000Z&details=https%3A%2F%2Fafisha.yandex.kz%2Fsemey%2Fstandup%2Flol-marketing&location=Semey+hub"
   },
   {
    "title": "Семейчанок приглашают на День открытых дверей в онкоцентр",
@@ -1627,6 +1648,44 @@
     "#город"
    ],
    "added": "2026-12-03",
+   "calendar_url": null
+  },
+  {
+   "title": "Как строится ЖК Jagalau в Семее: экскурсия по стройплощадке и этапы готовности",
+   "url": "https://www.arnapress.kz/zhkh/242734-kak-stroitsya-zhk-jagalau-v-semee-ekskursiya-po-stroyploshchadke-i-etapy-gotovnosti",
+   "source": "Arnapress",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "404b7b21d0d8",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-04",
+   "calendar_url": null
+  },
+  {
+   "title": "Семейде Чемпиондар лигасының шешуші кездесуі өтеді",
+   "url": "https://018.kz/26159-semejde-chempiondar-ligasyny-sheshushi-kezdesui-tedi.html",
+   "source": "018.kz",
+   "category": "анонс",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://018.kz/uploads/posts/2026-12/90ea2cd7-5fff-4aaa-bf7b-d08ece33ca00.webp",
+   "deadline": null,
+   "id": "6b96fc105eb7",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2026-12-04",
    "calendar_url": null
   }
  ],

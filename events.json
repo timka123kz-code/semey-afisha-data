@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T19:02+05:00",
+ "updated": "2026-12-05T19:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -1686,6 +1686,26 @@
    "emoji": "🔸",
    "tags": [],
    "added": "2026-12-04",
+   "calendar_url": null
+  },
+  {
+   "title": "В Семее построят «Дворец будущего»",
+   "url": "https://semeyinfo.kz/news/v-semee-postroyat-dvorets-budushchego",
+   "source": "Semey Info",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "dfffc1f9ca87",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-05",
    "calendar_url": null
   }
  ],

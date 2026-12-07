@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T00:00+05:00",
+ "updated": "2026-12-07T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -184,26 +184,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "Как будет развиваться левый берег Семея",
-   "url": "https://t.me/semeynewskzz/9426",
-   "source": "@semeynewskzz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "7597623fd3e4",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-07",
    "calendar_url": null
   },
   {

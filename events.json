@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T19:01+05:00",
+ "updated": "2026-12-08T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -204,46 +204,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "Критерии отбора дворов для благоустройства назвал аким Семея",
-   "url": "https://www.arnapress.kz/zhkh/242398-kriterii-otbora-dvorov-dlya-blagoustroystva-nazval-akim-semeya",
-   "source": "Arnapress",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "d1bc1f0dd57f",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-08",
-   "calendar_url": null
-  },
-  {
-   "title": "Сразу два марафона пройдут за два дня в Семее",
-   "url": "https://www.arnapress.kz/sport/242400-srazu-dva-marafona-proydut-za-dva-dnya-v-semee",
-   "source": "Arnapress",
-   "category": "анонс",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://arnapress.kz/storage/articles/converted/17914411223451176_w.jpg",
-   "deadline": null,
-   "id": "edadea6f4102",
-   "emoji": "🏃",
-   "tags": [
-    "#зож"
-   ],
-   "added": "2026-10-08",
    "calendar_url": null
   },
   {

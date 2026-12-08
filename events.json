@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T07:01+05:00",
+ "updated": "2026-12-08T19:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -83,6 +83,26 @@
    ],
    "added": "2026-12-02",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=2026+%D0%B6%D1%8B%D0%BB%D2%93%D1%8B+11+%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D2%9B%D1%81%D0%B0%D0%BD%D0%B4%D0%B0+%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D2%A3+%D0%B1%D0%B0%D1%80%D0%BB%D1%8B%D2%9B+%D1%96%D1%80%D1%96+%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B%D0%BD%D0%B4%D0%B0+%C2%AB%D0%A5%D0%B0%D0%BB%D1%8B%D2%9B+%D0%B7%D0%B0%D2%A3%D0%B3%D0%B5%D1%80%D1%96%C2%BB+%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B+%D0%B0%D0%BA%D1%86%D0%B8%D1%8F%D1%81%D1%8B+%D3%A9%D1%82%D0%B5%D0%B4%D1%96&dates=20261211%2F20261212&details=https%3A%2F%2Ft.me%2Fabaiaqparatkz%2F35104&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
+  },
+  {
+   "title": "11 декабря 2026 года по инициативе Генеральной прокуратуры Республики Казахстан в городе Семее состоится очередная…",
+   "url": "https://t.me/semeynewskzz/9744",
+   "source": "@semeynewskzz",
+   "category": "анонс",
+   "day": "2026-12-11",
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": "Бесплатно",
+   "image": "https://cdn4.telesco.pe/file/YiUsUKBa2gSBnewXavSHI9cg___rBKZuSqWWHG7GlprRh5NHRnqcJ7L5e4sPgB4LVHn5dX3oDUzZFu0WN6Q92JB2rmb6kmZdWDvSRsE74HNsBnL8VWRrlzRSDpxXwj2rCotM5Wy53CC8A7shkje2Y_cY9V5oRmZojco9t9PQknbfLMJh-5WqGtIwUHD1Y_L0yS-bfXqZVk_XOTQLJwXxIh1YsvwHRvuaI0bMxqOhJl2pEVpRLb47yUG2lTkYcUO1RKIpSFRLn7VrVkgfEai8giJgYFue77LbMdhVL5Y3N1IW98t7gJBWZUGr7FCwTkgulZdcPm14AF5-s7Po5GoDhw.jpg",
+   "deadline": null,
+   "id": "6204f326ece3",
+   "emoji": "🔸",
+   "tags": [
+    "#бесплатно"
+   ],
+   "added": "2026-12-08",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=11+%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F+2026+%D0%B3%D0%BE%D0%B4%D0%B0+%D0%BF%D0%BE+%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D1%82%D0%B8%D0%B2%D0%B5+%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9+%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D1%8B+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8+%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD+%D0%B2+%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B5+%D0%A1%D0%B5%D0%BC%D0%B5%D0%B5+%D1%81%D0%BE%D1%81%D1%82%D0%BE%D0%B8%D1%82%D1%81%D1%8F+%D0%BE%D1%87%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D0%B0%D1%8F%E2%80%A6&dates=20261211%2F20261212&details=https%3A%2F%2Ft.me%2Fsemeynewskzz%2F9744&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
   },
   {
    "title": "Lol Marketing",
@@ -1548,6 +1568,27 @@
     "#город"
    ],
    "added": "2026-12-05",
+   "calendar_url": null
+  },
+  {
+   "title": "Семейде балаларға арналған заманауи оңалту орталығы салынады",
+   "url": "https://www.arnapress.kz/zdravoohranenie/242747-semeyde-balalar-a-arnal-an-zamanaui-o-altu-ortaly-y-salynady",
+   "source": "Arnapress",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "6896e1a8bf35",
+   "emoji": "🏙",
+   "tags": [
+    "#город",
+    "#детям"
+   ],
+   "added": "2026-12-08",
    "calendar_url": null
   }
  ],

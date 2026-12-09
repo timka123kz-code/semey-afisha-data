@@ -1,50 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-09T19:02+05:00",
+ "updated": "2026-12-10T00:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
   "channel": "https://t.me/semeyafisha"
  },
  "events": [
-  {
-   "title": "«ЕЛІМАЙ» 2015 МОСКВА ҚАЛАСЫНДА ӨТЕТІН ХАЛЫҚАРАЛЫҚ ТУРНИРГЕ АТТАНАДЫ!",
-   "url": "https://t.me/fc_elimai/7036",
-   "source": "@fc_elimai",
-   "category": "анонс",
-   "day": "2026-12-09",
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://cdn4.telesco.pe/file/Ykd7xT9gg5JlCL30zKZ1s-ePvGSbnsSVCsB5kYSuw8MnQ-bzDbj_CiAeHZeROCHUgjHid-f3AaRcfJvakMWM7yZ_liizMK1WF6rPOS2OdmaJXoSfj4PSdmbfB6Zrd-YHv0z2lxKpcLAu1pAFLBvWGz98FRZ7I04duyEFlHSuI2zl_Chj5Nz20yqhlKo9neb6VsKkj1zF3XvSJ13BOOz4s5k7XrBR-nyKqDHMhaZIW1ELjPlSk4o5qwPpjLYQjmYGc4G-S5sf6NG3_GyfM4OhdLn-mfi1Kl7cjCsZl2E1QW4iaF6JFyBQ6dDJifsqI8JPJuVh8nYgBqx2MFNZX8opRQ.jpg",
-   "deadline": null,
-   "id": "29c932b74d0f",
-   "emoji": "🔸",
-   "tags": [],
-   "added": "2026-12-06",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%C2%AB%D0%95%D0%9B%D0%86%D0%9C%D0%90%D0%99%C2%BB+2015+%D0%9C%D0%9E%D0%A1%D0%9A%D0%92%D0%90+%D2%9A%D0%90%D0%9B%D0%90%D0%A1%D0%AB%D0%9D%D0%94%D0%90+%D3%A8%D0%A2%D0%95%D0%A2%D0%86%D0%9D+%D0%A5%D0%90%D0%9B%D0%AB%D2%9A%D0%90%D0%A0%D0%90%D0%9B%D0%AB%D2%9A+%D0%A2%D0%A3%D0%A0%D0%9D%D0%98%D0%A0%D0%93%D0%95+%D0%90%D0%A2%D0%A2%D0%90%D0%9D%D0%90%D0%94%D0%AB%21&dates=20261209%2F20261210&details=https%3A%2F%2Ft.me%2Ffc_elimai%2F7036&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
-  },
-  {
-   "title": "Пародисты",
-   "url": "https://afisha.yandex.kz/semey/standup/parodisty",
-   "source": "Яндекс Афиша",
-   "category": "стендап",
-   "day": "2026-12-09",
-   "time": "20:00",
-   "place": "Кофеман",
-   "price": "от 2 000 тнг",
-   "extra": null,
-   "image": "https://avatars.mds.yandex.net/get-afishanew/4487581/76118a28c04627cbfe0d7f35529cf0de/1200x628_wmark_tickets",
-   "deadline": null,
-   "id": "23c01656727d",
-   "emoji": "😂",
-   "tags": [
-    "#стендап"
-   ],
-   "added": "2026-12-01",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9F%D0%B0%D1%80%D0%BE%D0%B4%D0%B8%D1%81%D1%82%D1%8B&dates=20261209T150000Z%2F20261209T170000Z&details=https%3A%2F%2Fafisha.yandex.kz%2Fsemey%2Fstandup%2Fparodisty&location=%D0%9A%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D0%BD"
-  },
   {
    "title": "11 декабря 2026 года одновременно во всех городах Республики Казахстан пройдет 10-я юбилейная масштабная…",
    "url": "https://t.me/semeynewskzz/9711",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T19:01+05:00",
+ "updated": "2026-12-09T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -224,46 +224,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "На сегодняшний день основная подготовительная работа уже проведена. Между Социально – предпринимательской…",
-   "url": "https://t.me/semeynewskzz/9432",
-   "source": "@semeynewskzz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "ac2bb53c67f4",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-09",
-   "calendar_url": null
-  },
-  {
-   "title": "Абай облысында күнбағыс қалдығын кәдеге жарататын өндіріс ашылады",
-   "url": "https://t.me/abai_oblysynyn_akimdigi/41729",
-   "source": "@abai_oblysynyn_akimdigi",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "489875c36422",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-09",
    "calendar_url": null
   },
   {

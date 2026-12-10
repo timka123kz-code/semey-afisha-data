@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10T07:02+05:00",
+ "updated": "2026-12-10T19:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -1564,6 +1564,207 @@
    "emoji": "🔸",
    "tags": [],
    "added": "2026-12-09",
+   "calendar_url": null
+  },
+  {
+   "title": "Абай облысында “Халық заңгері” республикалық акциясы өтеді",
+   "url": "https://www.arnapress.kz/obshchestvo/242768-abay-oblysynda-haly-za-geri-respublikaly-akciyasy-tedi",
+   "source": "Arnapress",
+   "category": "анонс",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://arnapress.kz/storage/articles/converted/1796875497781775.jpg",
+   "deadline": null,
+   "id": "3b951c7866d9",
+   "emoji": "📣",
+   "tags": [
+    "#акция"
+   ],
+   "added": "2026-12-10",
+   "calendar_url": null
+  },
+  {
+   "title": "В Семее построят новый лицей «Білім-Инновация» на 400 одарённых детей",
+   "url": "https://semey.city/novosti-semeya/60214/",
+   "source": "Семей Сити",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "19aa545bb0ae",
+   "emoji": "🏙",
+   "tags": [
+    "#город",
+    "#детям"
+   ],
+   "added": "2026-12-10",
+   "calendar_url": null
+  },
+  {
+   "title": "В Семее появится современный центр настольного тенниса",
+   "url": "https://semey.city/novosti-semeya/60203/",
+   "source": "Семей Сити",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "86cae89f2911",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-10",
+   "calendar_url": null
+  },
+  {
+   "title": "В Семее строят современный Медиацентр",
+   "url": "https://semey.city/novosti-semeya/60202/",
+   "source": "Семей Сити",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "2d8a618c1f8f",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-10",
+   "calendar_url": null
+  },
+  {
+   "title": "В Абайской области построят металлургический комплекс за 1,8 млрд долларов",
+   "url": "https://semey.city/novosti-semeya/60176/",
+   "source": "Семей Сити",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "712982f6f6fd",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-10",
+   "calendar_url": null
+  },
+  {
+   "title": "В Семее строят три крупных объекта: новые спорткомплексы и школу BINOM",
+   "url": "https://semey.city/novosti-semeya/60154/",
+   "source": "Семей Сити",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "3ccae38e2e1f",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-10",
+   "calendar_url": null
+  },
+  {
+   "title": "В Семее построят новый жилой квартал на 2112 квартир",
+   "url": "https://semey.city/novosti-semeya/60118/",
+   "source": "Семей Сити",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "a8e9e8c8c642",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-10",
+   "calendar_url": null
+  },
+  {
+   "title": "В Семее состоится ночной марафон посвящённый Дню города",
+   "url": "https://semey.city/novosti-semeya/60065/",
+   "source": "Семей Сити",
+   "category": "анонс",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://semey.city/images/2019/00/60065-2026-09-15-12-5115-202.jpg",
+   "deadline": null,
+   "id": "9b1acea8556d",
+   "emoji": "🏃",
+   "tags": [
+    "#зож"
+   ],
+   "added": "2026-12-10",
+   "calendar_url": null
+  },
+  {
+   "title": "Вокзал Семея обновят до октября: аким области проверил ход реконструкции",
+   "url": "https://semey.city/novosti-semeya/60054/",
+   "source": "Семей Сити",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "5754c9c0c627",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-10",
+   "calendar_url": null
+  },
+  {
+   "title": "☄️В Семее активно продолжаются работы по благоустройству",
+   "url": "https://semeyinfo.kz/news/v-semee-aktivno-prodolzhayutsya-raboty-po-blagoustrojstvu",
+   "source": "Semey Info",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "39af8563c33d",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-10",
    "calendar_url": null
   }
  ],

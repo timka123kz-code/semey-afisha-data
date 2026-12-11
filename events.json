@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10T19:01+05:00",
+ "updated": "2026-12-11T19:31+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -125,6 +125,24 @@
    ],
    "added": "2026-12-04",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lol+Marketing&dates=20261212T140000Z%2F20261212T160000Z&details=https%3A%2F%2Fafisha.yandex.kz%2Fsemey%2Fstandup%2Flol-marketing&location=Semey+hub"
+  },
+  {
+   "title": "12 желтоқсан күні сағат 19:00-де Абай атындағы облыстық әмбебап кітапханасында өтеді деп жоспарланған «Момышұлы»…",
+   "url": "https://t.me/abai_madeniet/808",
+   "source": "@abai_madeniet",
+   "category": "анонс",
+   "day": "2026-12-12",
+   "time": "19:00",
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://cdn4.telesco.pe/file/WuHaFg42lUVDKZ7ZoZKoap9mvKUYf2GzH7GDK8ZfnlOeuWdF2E5ZMpREVwz2TpLA0p_VWl0V0ylrGDDDKd8x5fkBKYhk-v0W3b65V0OHN9HkLQlYZwOCT-HZu-WYMneDtbIM-FLlVxwpUgScYxNuloOwD0wZJ3A5iAQ1jXwhcGTg1g_EE3kUFniPSb_YIKg3foQFzEwG3FRdQgvyKtct8cdDUAfEBS2vaiKNsAP2q5RZoyrIPLykDZ8IfeYKXFtcOpwOzY5ILEPnFmr9Mkqrl0uXa4mE9CGd6L6ww_7jrQQO5LviRRYf4JfB1bt-2g6v-Z_AUfJZG9vsWQEk1FYXHQ.jpg",
+   "deadline": null,
+   "id": "eccca7a99841",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2026-12-11",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=12+%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D2%9B%D1%81%D0%B0%D0%BD+%D0%BA%D2%AF%D0%BD%D1%96+%D1%81%D0%B0%D2%93%D0%B0%D1%82+19%3A00-%D0%B4%D0%B5+%D0%90%D0%B1%D0%B0%D0%B9+%D0%B0%D1%82%D1%8B%D0%BD%D0%B4%D0%B0%D2%93%D1%8B+%D0%BE%D0%B1%D0%BB%D1%8B%D1%81%D1%82%D1%8B%D2%9B+%D3%99%D0%BC%D0%B1%D0%B5%D0%B1%D0%B0%D0%BF+%D0%BA%D1%96%D1%82%D0%B0%D0%BF%D1%85%D0%B0%D0%BD%D0%B0%D1%81%D1%8B%D0%BD%D0%B4%D0%B0+%D3%A9%D1%82%D0%B5%D0%B4%D1%96+%D0%B4%D0%B5%D0%BF+%D0%B6%D0%BE%D1%81%D0%BF%D0%B0%D1%80%D0%BB%D0%B0%D0%BD%D2%93%D0%B0%D0%BD+%C2%AB%D0%9C%D0%BE%D0%BC%D1%8B%D1%88%D2%B1%D0%BB%D1%8B%C2%BB%E2%80%A6&dates=20261212T140000Z%2F20261212T160000Z&details=https%3A%2F%2Ft.me%2Fabai_madeniet%2F808&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
   },
   {
    "title": "Тәуелсіздік күніне орай 2026 жылғы 12 желтоқсан күні сағат 9:00-ден 13:00-ге дейін «SHYGYS MALL» сауда үйінің…",

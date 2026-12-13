@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13T00:00+05:00",
+ "updated": "2026-12-13T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -106,46 +106,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "В Семее строят четырёхэтажную школу BINOM на 1400 мест.",
-   "url": "https://t.me/abainewskz/21695",
-   "source": "@abainewskz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "521229495f5a",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-13",
-   "calendar_url": null
-  },
-  {
-   "title": "В г.Семей продолжается строительство новой школы образовательной сети BINOM, рассчитанной на 1400 учеников. Открытие…",
-   "url": "https://t.me/semeynewskzz/9451",
-   "source": "@semeynewskzz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "35dcb4d60a5f",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-13",
    "calendar_url": null
   },
   {

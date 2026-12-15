@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T19:02+05:00",
+ "updated": "2026-12-15T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -146,26 +146,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "Вы спрашиваете – Arnapress выясняет: когда откроют проезд по Мухамедханова и что с ремонтом коллектора в Семее",
-   "url": "https://www.arnapress.kz/zhkh/242446-vy-sprashivaete-arnapress-vyyasnyaet-kogda-otkroyut-proezd-po-muhamedhanova-i-chto-s-remontom-kollektora-v-semee",
-   "source": "Arnapress",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "dc65953bb228",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-15",
    "calendar_url": null
   },
   {

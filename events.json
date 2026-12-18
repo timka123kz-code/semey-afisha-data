@@ -1,48 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-18T07:03+05:00",
+ "updated": "2026-12-19T00:00+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
   "channel": "https://t.me/semeyafisha"
  },
  "events": [
-  {
-   "title": "Праздничное мероприятие состоится уже завтра, 18 декабря, на площади Абая.⁣",
-   "url": "https://t.me/gorodsemey/1049",
-   "source": "@gorodsemey",
-   "category": "анонс",
-   "day": "2026-12-18",
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://cdn4.telesco.pe/file/Zdk0lyq_S2StAequ2uACY5hJ6WzRcoronLd2xvu-yYLHT61rW8MPWF-gxyCyN_8RhDocqc992_47nAeVNzL4j7b81QIwaprZSbPwvC19rSmPLfWOUHXChLkDxDl0jSwblyExZ81BDdjUVsn9YOgbjO0l_bAe969MNBR9qGHkCM_AtgHfo24KNFsCI1nDsvf0AMAz9nHGRbiRx-pC75LhIqBUCxhI2rDRrnCcmPY6077Pbq0VefVib3ePOQafTmOpK1S3YjbRdcQA8PNFHCaLgPBILE7M_6FwXEVDId7TWiHuUcM8tfLM_U58h2hjZgjjjBnu0XA_oXsofYNa27yeNA.jpg",
-   "deadline": null,
-   "id": "3dcbe79ff68d",
-   "emoji": "🔸",
-   "tags": [],
-   "added": "2026-12-18",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9F%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D1%87%D0%BD%D0%BE%D0%B5+%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5+%D1%81%D0%BE%D1%81%D1%82%D0%BE%D0%B8%D1%82%D1%81%D1%8F+%D1%83%D0%B6%D0%B5+%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0%2C+18+%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F%2C+%D0%BD%D0%B0+%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8+%D0%90%D0%B1%D0%B0%D1%8F.%E2%81%A3&dates=20261218%2F20261219&details=https%3A%2F%2Ft.me%2Fgorodsemey%2F1049&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
-  },
-  {
-   "title": "Мерекелік кешке Аяз ата мен Ақшақар қатысып, жергілікті өнерпаздар жаңа жылдық ән-шашуларын тарту етеді.",
-   "url": "https://t.me/semeyakimdigi/23947",
-   "source": "@semeyakimdigi",
-   "category": "анонс",
-   "day": "2026-12-18",
-   "time": "17:00",
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://cdn4.telesco.pe/file/ftH21d3yWvH3g-vLNYftJNecPC9qsF6lWGnO60DX9jACO3lWXXiVnkTq0XlVc_rheOCF8UAPewI4m3zNjsXalAV9peXdELYxHc3oXnoUg-lo7xD-RDUYNaqiogSNq9FpUPBHOLMLPukZkwLAmjeXDCusg7jamDdV4ts_dboFENUe0vCqqdpPFESzgkWe5S4bNnYBKj8gQ0I_XIgUHUYmc75_brQ0MrTxYxhQ8GrVoribUqKAdjzmlQ1nh9XF2XawyNyhWTSxfNFLkA1vurr5CEO3RrWS8-CKt7_8GncGq14_0yX7m4M5ZJfpFDGNiNwBS7KA0f4kk0vzZSOrFsoLKg.jpg",
-   "deadline": null,
-   "id": "a928b16f755f",
-   "emoji": "🔸",
-   "tags": [],
-   "added": "2026-12-17",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9C%D0%B5%D1%80%D0%B5%D0%BA%D0%B5%D0%BB%D1%96%D0%BA+%D0%BA%D0%B5%D1%88%D0%BA%D0%B5+%D0%90%D1%8F%D0%B7+%D0%B0%D1%82%D0%B0+%D0%BC%D0%B5%D0%BD+%D0%90%D2%9B%D1%88%D0%B0%D2%9B%D0%B0%D1%80+%D2%9B%D0%B0%D1%82%D1%8B%D1%81%D1%8B%D0%BF%2C+%D0%B6%D0%B5%D1%80%D0%B3%D1%96%D0%BB%D1%96%D0%BA%D1%82%D1%96+%D3%A9%D0%BD%D0%B5%D1%80%D0%BF%D0%B0%D0%B7%D0%B4%D0%B0%D1%80+%D0%B6%D0%B0%D2%A3%D0%B0+%D0%B6%D1%8B%D0%BB%D0%B4%D1%8B%D2%9B+%D3%99%D0%BD-%D1%88%D0%B0%D1%88%D1%83%D0%BB%D0%B0%D1%80%D1%8B%D0%BD+%D1%82%D0%B0%D1%80%D1%82%D1%83+%D0%B5%D1%82%D0%B5%D0%B4%D1%96.&dates=20261218T120000Z%2F20261218T140000Z&details=https%3A%2F%2Ft.me%2Fsemeyakimdigi%2F23947&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
-  },
   {
    "title": "Футзал: Семей — Тулпар",
    "url": "https://ticketon.kz/sports/event/fk-semey-fk-tulpar-2026",

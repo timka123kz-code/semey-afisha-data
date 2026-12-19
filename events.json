@@ -1,12 +1,33 @@
 {
  "version": 1,
- "updated": "2026-12-19T00:00+05:00",
+ "updated": "2026-12-19T07:02+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
   "channel": "https://t.me/semeyafisha"
  },
  "events": [
+  {
+   "title": "20 желтоқсан күні Сіздерді «Отбасы Fest» қайырымдылық жәрмеңкесіне шақырамыз!",
+   "url": "https://t.me/abaiaqparatkz/35361",
+   "source": "@abaiaqparatkz",
+   "category": "анонс",
+   "day": "2026-12-20",
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://cdn4.telesco.pe/file/T89ODGtI1q5NUnSpJBuD9CzmcuuIpErtYW7O8tlH2T-8gBbsGcFUybniPWPp-Ul1Sp0pfweJF5DZTJioxhh8YbapXarMVywvfNKARTQvX7oa7Fp4yTUF_EdAfI4_MsM5bG1oVT2EGuNgQ1__kdChTbg0rRi5kzqMS4HkSxtUtLjEa1Z24S9Zf-5yAxtbLayJrbbTDo57TnyiXNFExDDcRKJssxggT8qCoyRaLHdMhOxvpKoLImVBUQm6cCdKuMVczQwiWxSs3SlIcEq-hshQhlk-H7J8DFB1qaMHnz3WFakO0NK4Uc6UmZVZrsS2VLG6E9YnWaVlHQaiQTtVcBghsw.jpg",
+   "deadline": null,
+   "id": "5a324fff7cdf",
+   "emoji": "🛍",
+   "tags": [
+    "#полезное",
+    "#ярмарка"
+   ],
+   "added": "2026-12-19",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=20+%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D2%9B%D1%81%D0%B0%D0%BD+%D0%BA%D2%AF%D0%BD%D1%96+%D0%A1%D1%96%D0%B7%D0%B4%D0%B5%D1%80%D0%B4%D1%96+%C2%AB%D0%9E%D1%82%D0%B1%D0%B0%D1%81%D1%8B+Fest%C2%BB+%D2%9B%D0%B0%D0%B9%D1%8B%D1%80%D1%8B%D0%BC%D0%B4%D1%8B%D0%BB%D1%8B%D2%9B+%D0%B6%D3%99%D1%80%D0%BC%D0%B5%D2%A3%D0%BA%D0%B5%D1%81%D1%96%D0%BD%D0%B5+%D1%88%D0%B0%D2%9B%D1%8B%D1%80%D0%B0%D0%BC%D1%8B%D0%B7%21&dates=20261220%2F20261221&details=https%3A%2F%2Ft.me%2Fabaiaqparatkz%2F35361&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
+  },
   {
    "title": "Футзал: Семей — Тулпар",
    "url": "https://ticketon.kz/sports/event/fk-semey-fk-tulpar-2026",
@@ -166,24 +187,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "Семейде халықаралық Сабантой мерекесі өтеді",
-   "url": "https://www.arnapress.kz/kultura/242466-semeyde-haly-araly-sabantoy-merekesi-tedi",
-   "source": "Arnapress",
-   "category": "анонс",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://arnapress.kz/storage/articles/converted/17924054055432775.jpg",
-   "deadline": null,
-   "id": "2246c2f379a4",
-   "emoji": "🔸",
-   "tags": [],
-   "added": "2026-10-19",
    "calendar_url": null
   },
   {

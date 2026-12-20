@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T07:02+05:00",
+ "updated": "2026-12-20T07:02+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -187,47 +187,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "Семейчан приглашают на сельскохозяйственную ярмарку",
-   "url": "https://www.arnapress.kz/selskoe-hozyaystvo/242482-semeychan-priglashayut-na-selskohozyaystvennuyu-yarmarku",
-   "source": "Arnapress",
-   "category": "анонс",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://arnapress.kz/storage/articles/converted/17925017747246176.jpg",
-   "deadline": null,
-   "id": "1d024bdc3527",
-   "emoji": "🛍",
-   "tags": [
-    "#полезное",
-    "#ярмарка"
-   ],
-   "added": "2026-10-20",
-   "calendar_url": null
-  },
-  {
-   "title": "Ұлттық өнер кеші: Семейде \"Айша бибі\" ансамблінің концерті өтеді",
-   "url": "https://www.arnapress.kz/kultura/242480-ltty-ner-keshi-semeyde-aysha-bibi-ansamblini-koncerti-tedi",
-   "source": "Arnapress",
-   "category": "анонс",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://arnapress.kz/storage/articles/converted/17925030209449775.jpg",
-   "deadline": null,
-   "id": "3524fb9c075a",
-   "emoji": "🎤",
-   "tags": [
-    "#концерт"
-   ],
-   "added": "2026-10-20",
    "calendar_url": null
   },
   {

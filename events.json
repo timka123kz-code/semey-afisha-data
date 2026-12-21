@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T07:03+05:00",
+ "updated": "2026-12-21T19:02+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -86,6 +86,45 @@
    ],
    "added": "2026-12-14",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%A4%D1%83%D1%82%D0%B7%D0%B0%D0%BB%3A+%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9+%E2%80%94+%D0%A2%D1%83%D0%BB%D0%BF%D0%B0%D1%80&dates=20261222T140000Z%2F20261222T160000Z&details=https%3A%2F%2Fticketon.kz%2Fsports%2Fevent%2Ffk-semey-fk-tulpar-2026&location=%D0%90%D0%B1%D0%B0%D0%B9+%D0%90%D1%80%D0%B5%D0%BD%D0%B0"
+  },
+  {
+   "title": "Сіздерді 23 желтоқсан күні Қарағайлы шағын ауданында орналасқан Республика алаңында өтетін қаланың бас шыршасының…",
+   "url": "https://t.me/abaiaqparatkz/35397",
+   "source": "@abaiaqparatkz",
+   "category": "анонс",
+   "day": "2026-12-23",
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://cdn4.telesco.pe/file/qqxpCXfywgzhlnWK3r32JneMu3qbvNYjal8Epj1QS4ObKeQxufjaSuSgJ-GTCZYYfLcMd3tijOa_-nwdn-ezpDWhgA281BsuQs2RAvcJreKr_LQReG10z3MfuZ752eRcfx1p7HRpwUcalQyfxSm-CPBjvJP5pi17_930aGZ4YQQroV0JChWMkezeCVBhhYdMcEzbvPypkcSXjUXw3Hyf4YB58EdNoZgmSzEgOOE_X84twcHOuVMJQmr9ljvzogLBFE5HJJ7qNlYQKVkTiM72pXD_ldFdCasdKrBMvIQlRydH58kgnVPJk8klY8YuVEWGADvng0deb7_P2JMql7nZDg.jpg",
+   "deadline": null,
+   "id": "f583bf463361",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2026-12-21",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%A1%D1%96%D0%B7%D0%B4%D0%B5%D1%80%D0%B4%D1%96+23+%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D2%9B%D1%81%D0%B0%D0%BD+%D0%BA%D2%AF%D0%BD%D1%96+%D2%9A%D0%B0%D1%80%D0%B0%D2%93%D0%B0%D0%B9%D0%BB%D1%8B+%D1%88%D0%B0%D2%93%D1%8B%D0%BD+%D0%B0%D1%83%D0%B4%D0%B0%D0%BD%D1%8B%D0%BD%D0%B4%D0%B0+%D0%BE%D1%80%D0%BD%D0%B0%D0%BB%D0%B0%D1%81%D2%9B%D0%B0%D0%BD+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0+%D0%B0%D0%BB%D0%B0%D2%A3%D1%8B%D0%BD%D0%B4%D0%B0+%D3%A9%D1%82%D0%B5%D1%82%D1%96%D0%BD+%D2%9B%D0%B0%D0%BB%D0%B0%D0%BD%D1%8B%D2%A3+%D0%B1%D0%B0%D1%81+%D1%88%D1%8B%D1%80%D1%88%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D2%A3%E2%80%A6&dates=20261223%2F20261224&details=https%3A%2F%2Ft.me%2Fabaiaqparatkz%2F35397&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
+  },
+  {
+   "title": "Вас ждут концертная программа с участием местных артистов, театрализованное представление, выступление Деда Мороза и…",
+   "url": "https://t.me/semeynewskzz/9830",
+   "source": "@semeynewskzz",
+   "category": "анонс",
+   "day": "2026-12-23",
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "f46fced658e7",
+   "emoji": "🎤",
+   "tags": [
+    "#концерт",
+    "#театр"
+   ],
+   "added": "2026-12-21",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D0%B0%D1%81+%D0%B6%D0%B4%D1%83%D1%82+%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82%D0%BD%D0%B0%D1%8F+%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0+%D1%81+%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B5%D0%BC+%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D1%85+%D0%B0%D1%80%D1%82%D0%B8%D1%81%D1%82%D0%BE%D0%B2%2C+%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%2C+%D0%B2%D1%8B%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%94%D0%B5%D0%B4%D0%B0+%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%B0+%D0%B8%E2%80%A6&dates=20261223%2F20261224&details=https%3A%2F%2Ft.me%2Fsemeynewskzz%2F9830&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
   },
   {
    "title": "Казахстанским школьникам осталось учиться две недели до зимних каникул. В этом году отдых учеников начнется раньше…",
@@ -1551,6 +1590,47 @@
     "#акция"
    ],
    "added": "2026-12-18",
+   "calendar_url": null
+  },
+  {
+   "title": "2027 жылғы 1 қаңтардан бастап қазақстандықтар Temu, AliExpress және Pinduoduo платформаларынан тауар тапсырыс…",
+   "url": "https://t.me/abaiaqparatkz/35385",
+   "source": "@abaiaqparatkz",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "ae47f2a8ba51",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-21",
+   "calendar_url": null
+  },
+  {
+   "title": "Жаңа жыл қарсаңында ІІМ «Пиротехника» жедел-профилактикалық іс-шарасын өткізіп жатыр. Тексеру барысында 80-ге жуық…",
+   "url": "https://t.me/abaiaqparatkz/35386",
+   "source": "@abaiaqparatkz",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "e9677b05d90e",
+   "emoji": "🏙",
+   "tags": [
+    "#город",
+    "#полезное"
+   ],
+   "added": "2026-12-21",
    "calendar_url": null
   }
  ],

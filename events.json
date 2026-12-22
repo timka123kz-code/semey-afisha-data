@@ -1,52 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-22T19:03+05:00",
+ "updated": "2026-12-23T00:00+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
   "channel": "https://t.me/semeyafisha"
  },
  "events": [
-  {
-   "title": "21 және 22 желтоқсан күндері командамыз Қазақстан чемпионатының 2026/27 жылғы маусымы аясында «Тұлпар» футзал…",
-   "url": "https://t.me/abaiaqparatkz/35380",
-   "source": "@abaiaqparatkz",
-   "category": "анонс",
-   "day": "2026-12-22",
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": "Бесплатно",
-   "image": "https://cdn4.telesco.pe/file/FZJyavCuAdG_P4vjz2_7qaazWTWhPlQX7Ps6IREhrvJ6dUeOOsbQF96LVgaae2oVZ4zuUSU2BXJBiIUfDtNBTsIhq9DnIt7G--l9EwdfX8TfapbHPJitG5Wdy9wrl-4HZsjpaAnR67GjzX6a56H0EF8965hV7SgdYHaysP2k5yR_AZo-C5P-MREPeRmTNFqIrQZOmtBg6vj-0-WlVw_oV-FCC5-QKQg-KPXWitkw8R5Ut-3-Lkq99dCAKJl0OAEK3UNXk4LrmqsahRal6Akrn_vS8YcRfbw8pR9cWqtuTt-LS_WL-1u_xJvDawNgx9UctU00QbfwjR6d8wdKtbwAdQ.jpg",
-   "deadline": null,
-   "id": "19a3624b7787",
-   "emoji": "🔸",
-   "tags": [
-    "#бесплатно"
-   ],
-   "added": "2026-12-21",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=21+%D0%B6%D3%99%D0%BD%D0%B5+22+%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D2%9B%D1%81%D0%B0%D0%BD+%D0%BA%D2%AF%D0%BD%D0%B4%D0%B5%D1%80%D1%96+%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0%D0%BC%D1%8B%D0%B7+%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD+%D1%87%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82%D1%8B%D0%BD%D1%8B%D2%A3+2026%2F27+%D0%B6%D1%8B%D0%BB%D2%93%D1%8B+%D0%BC%D0%B0%D1%83%D1%81%D1%8B%D0%BC%D1%8B+%D0%B0%D1%8F%D1%81%D1%8B%D0%BD%D0%B4%D0%B0+%C2%AB%D0%A2%D2%B1%D0%BB%D0%BF%D0%B0%D1%80%C2%BB+%D1%84%D1%83%D1%82%D0%B7%D0%B0%D0%BB%E2%80%A6&dates=20261222%2F20261223&details=https%3A%2F%2Ft.me%2Fabaiaqparatkz%2F35380&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
-  },
-  {
-   "title": "Футзал: Семей — Тулпар",
-   "url": "https://ticketon.kz/sports/event/fk-semey-fk-tulpar-2026",
-   "source": "МФК «Семей»",
-   "category": "футзал",
-   "day": "2026-12-22",
-   "time": "19:00",
-   "place": "Абай Арена",
-   "price": null,
-   "extra": "Суперлига 2026/27· 20-й тур",
-   "image": null,
-   "deadline": null,
-   "id": "f0afe32751ed",
-   "emoji": "⚽",
-   "tags": [
-    "#футзал"
-   ],
-   "added": "2026-12-14",
-   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%A4%D1%83%D1%82%D0%B7%D0%B0%D0%BB%3A+%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9+%E2%80%94+%D0%A2%D1%83%D0%BB%D0%BF%D0%B0%D1%80&dates=20261222T140000Z%2F20261222T160000Z&details=https%3A%2F%2Fticketon.kz%2Fsports%2Fevent%2Ffk-semey-fk-tulpar-2026&location=%D0%90%D0%B1%D0%B0%D0%B9+%D0%90%D1%80%D0%B5%D0%BD%D0%B0"
-  },
   {
    "title": "Сіздерді 23 желтоқсан күні Қарағайлы шағын ауданында орналасқан Республика алаңында өтетін қаланың бас шыршасының…",
    "url": "https://t.me/abaiaqparatkz/35397",

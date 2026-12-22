@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T00:00+05:00",
+ "updated": "2026-12-22T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -107,6 +107,26 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%BC+%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC+%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D0%BE%D1%81%D1%8C+%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F+%D0%B4%D0%B2%D0%B5+%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8+%D0%B4%D0%BE+%D0%B7%D0%B8%D0%BC%D0%BD%D0%B8%D1%85+%D0%BA%D0%B0%D0%BD%D0%B8%D0%BA%D1%83%D0%BB.+%D0%92+%D1%8D%D1%82%D0%BE%D0%BC+%D0%B3%D0%BE%D0%B4%D1%83+%D0%BE%D1%82%D0%B4%D1%8B%D1%85+%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2+%D0%BD%D0%B0%D1%87%D0%BD%D0%B5%D1%82%D1%81%D1%8F+%D1%80%D0%B0%D0%BD%D1%8C%D1%88%D0%B5%E2%80%A6&dates=20261228%2F20261229&details=https%3A%2F%2Ft.me%2Fabainewskz%2F21896&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
   },
   {
+   "title": "Общий прикол",
+   "url": "https://afisha.yandex.kz/semey/standup/obshii-prikol",
+   "source": "Яндекс Афиша",
+   "category": "стендап",
+   "day": "2027-01-09",
+   "time": "20:00",
+   "place": "Bayleis",
+   "price": "от 2 000 тнг",
+   "extra": null,
+   "image": "https://avatars.mds.yandex.net/get-afishanew/14837015/b0ab89bd3697dd2a0ec559bbc5f7e295/1200x628_wmark_tickets",
+   "deadline": null,
+   "id": "460e6d8744ff",
+   "emoji": "😂",
+   "tags": [
+    "#стендап"
+   ],
+   "added": "2026-12-22",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9E%D0%B1%D1%89%D0%B8%D0%B9+%D0%BF%D1%80%D0%B8%D0%BA%D0%BE%D0%BB&dates=20270109T150000Z%2F20270109T170000Z&details=https%3A%2F%2Fafisha.yandex.kz%2Fsemey%2Fstandup%2Fobshii-prikol&location=Bayleis"
+  },
+  {
    "title": "Семейчанок приглашают на День открытых дверей в онкоцентр",
    "url": "https://www.arnapress.kz/zdravoohranenie/242319-semeychanok-priglashayut-na-den-otkrytyh-dverey-v-onkocentr",
    "source": "Arnapress",
@@ -185,66 +205,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "В Семее ко Дню Республики поднимут Государственный флаг и проведут концерт",
-   "url": "https://www.arnapress.kz/kultura/242492-v-semee-ko-dnyu-respubliki-podnimut-gosudarstvennyy-flag-i-provedut-koncert",
-   "source": "Arnapress",
-   "category": "анонс",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://arnapress.kz",
-   "deadline": null,
-   "id": "049b46f348cc",
-   "emoji": "🎤",
-   "tags": [
-    "#концерт"
-   ],
-   "added": "2026-10-22",
-   "calendar_url": null
-  },
-  {
-   "title": "Дом дружбы функционирует с 2011 года. В настоящее время в учреждении работают 6 сотрудников. Здесь действуют 4…",
-   "url": "https://t.me/abai_oblysynyn_akimdigi/42173",
-   "source": "@abai_oblysynyn_akimdigi",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://cdn4.telesco.pe/file/C5KStyWLeziuuj92RYZQ6ZpDmWKtoonU9RsKsgo3DKKB-USXRvxo0IZL_QYU2Wl92rd7Fvnl8Q0vqu-S6HI6Uprz3OIJd3BHJxm_zzS4-aW-EanOBPz5qZ5WmRByX96f1Tm6D9kdDgpMwrx2z5Zgywy-KogEpUtAjmnW80L2LI0nN5HFuZc2Bxe_wBXqulKFK_a5Q0zzlmDX3HcGbU6RgunSscaTUYuSV3_0jIkRg8ZqnavGyyARh4_LsO4a5-99Pb-0ODHsONEKMzxaPd1zAvFVORAb9kaUaDKRHjMI9FJIWDGr5GI9cNmhy32w7yDkV2jCkJf14oUzoatmca1jPg.jpg",
-   "deadline": null,
-   "id": "2e28394618b7",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-22",
-   "calendar_url": null
-  },
-  {
-   "title": "В Бородулихинском районе капитально отремонтировали Дом дружбы и благоустроили аллею",
-   "url": "https://t.me/abai_oblysynyn_akimdigi/42195",
-   "source": "@abai_oblysynyn_akimdigi",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": null,
-   "deadline": null,
-   "id": "d76eb5e97efa",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-22",
    "calendar_url": null
   },
   {
@@ -1591,6 +1551,44 @@
     "#полезное"
    ],
    "added": "2026-12-21",
+   "calendar_url": null
+  },
+  {
+   "title": "«Развитие горно-металлургической отрасли, глубокая переработка полезных ископаемых и открытие новых производств…",
+   "url": "https://t.me/semeynewskzz/9833",
+   "source": "@semeynewskzz",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://cdn4.telesco.pe/file/Fm-wEmYcCV7BCPYhNehqeVbSvzT57kcmjKQyVmkuVr4IiXxW__gbx9734eeu4orK_8uMSk0FTHB2u4g6DTOy5gxQDAyGAOwejH2vu-Dty0EqRvngjolBkHO222VdLZBfRyenovFoJs8s-1zZGtuGskzffWnCm2a4LHlgad3yDZs1z3nUFtzfmhddSOV6CY5_PVP0E_-vbG8rSqHgxNhRaLHvCivdWtgxlkiwcWJo2IERQfo1DTml0Bnchhq8NDVXf9xSHcANokdGYmOFfaKhzoOYqRDcRbixY5MZDqj3mMg0scDj1wVOllGVRkh1xtY0tkPOXa5Ie31ZsEMrHRLFYg.jpg",
+   "deadline": null,
+   "id": "10643f4032f0",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
+   "added": "2026-12-22",
+   "calendar_url": null
+  },
+  {
+   "title": "Сіздерді бір елдің, бір әулеттің тумалары, өнер жолында өзіндік қолтаңбасын қалыптастырған әпкелі-бауырлы Гүлмира…",
+   "url": "https://t.me/abaiaqparatkz/35402",
+   "source": "@abaiaqparatkz",
+   "category": "анонс",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://cdn4.telesco.pe/file/Uw0VP0cSSvaY8Fz4g7hd3uDfXnJihBzaaxVY6Cpbox_tGuGnitu7x9-mqaIAEZ8Ywi9xfpbdsG1Jt3vSOZzcvpZlaEV56NUzS9q--zD77hHyz4OUXR4TE7gQnUySifCkVUL6t6fx8j4-aghl45hC2ZcAkmH252cDzwlm-vKHU6gDojq2-JqJcKOniv-VabPIRoGH_LBGNyi2ejzW_w_zoOi3NxKHuG1KbddKxvcmn7DG-Yqx6h499ACa7JZwHzdfqBQxZ6HcG4nc4EFSRH3L5VDktppN0oRmz_kL5bVVIUjppgqnToNsBWYZ-SlWlnACO7HBg_ZH67pwyDXH1Hxpxw.jpg",
+   "deadline": null,
+   "id": "fba0d52af0b9",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2026-12-22",
    "calendar_url": null
   }
  ],

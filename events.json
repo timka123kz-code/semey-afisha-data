@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T07:01+05:00",
+ "updated": "2026-12-22T19:03+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -87,6 +87,24 @@
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D0%B0%D1%81+%D0%B6%D0%B4%D1%83%D1%82+%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82%D0%BD%D0%B0%D1%8F+%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0+%D1%81+%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B5%D0%BC+%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D1%85+%D0%B0%D1%80%D1%82%D0%B8%D1%81%D1%82%D0%BE%D0%B2%2C+%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%2C+%D0%B2%D1%8B%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%94%D0%B5%D0%B4%D0%B0+%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%B0+%D0%B8%E2%80%A6&dates=20261223%2F20261224&details=https%3A%2F%2Ft.me%2Fsemeynewskzz%2F9830&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
   },
   {
+   "title": "Праздничное мероприятие пройдёт на площади Республики в микрорайоне Карагайлы. Начало - в 17:00.⁣",
+   "url": "https://t.me/gorodsemey/1058",
+   "source": "@gorodsemey",
+   "category": "анонс",
+   "day": "2026-12-23",
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://cdn4.telesco.pe/file/CMpmmHOoV4v1sUVjTAFj3Neye12tvWa-i-kZIliTIfitXQmB4RlaqOEt4pwyeTvSsPDvWiTw3DX8GlxDPo_yBZY8TAZbTiLCwa1yjcNVznLTRl422j-YPx3svuFk51B9hxiWk8B7uF8dTXHZL9goLUqDNxl9VwQlPQsFevS7RbmwTS_ho9vjKIOeJ0F6InR8k3hSBH-Vfm9eC4ttWSoYhaoB_lU8VWKwGA9OOlEltO4EZHmso9peCAlzTNn6DM_B0_JetQF5SJCYIJhH3jdrVYlI8j8-pMXWpjZQlLmTqBysSs6qHQoXW1QMacYdApB9FplLTk2LnMGLX67fmK-1KA.jpg",
+   "deadline": null,
+   "id": "d6cae4c37643",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2026-12-22",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9F%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D1%87%D0%BD%D0%BE%D0%B5+%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5+%D0%BF%D1%80%D0%BE%D0%B9%D0%B4%D1%91%D1%82+%D0%BD%D0%B0+%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8+%D0%B2+%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5+%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%B9%D0%BB%D1%8B.+%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE+-+%D0%B2+17%3A00.%E2%81%A3&dates=20261223%2F20261224&details=https%3A%2F%2Ft.me%2Fgorodsemey%2F1058&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
+  },
+  {
    "title": "Казахстанским школьникам осталось учиться две недели до зимних каникул. В этом году отдых учеников начнется раньше…",
    "url": "https://t.me/abainewskz/21896",
    "source": "@abainewskz",
@@ -125,6 +143,46 @@
    ],
    "added": "2026-12-22",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9E%D0%B1%D1%89%D0%B8%D0%B9+%D0%BF%D1%80%D0%B8%D0%BA%D0%BE%D0%BB&dates=20270109T150000Z%2F20270109T170000Z&details=https%3A%2F%2Fafisha.yandex.kz%2Fsemey%2Fstandup%2Fobshii-prikol&location=Bayleis"
+  },
+  {
+   "title": "0 0 4 Театр «Өліара» спектаклі 7 февраля 2027 в 18:00, Қалалық мәдениет сарайы, Бауыржан Момышұлы көшесі, 43",
+   "url": "https://sxodim.com/semey/event/liara-spektakli-semey",
+   "source": "Sxodim",
+   "category": "другое",
+   "day": "2027-02-07",
+   "time": "18:00",
+   "place": "Қалалық мәдениет сарайы, Бауыржан Момышұлы көшесі, 43",
+   "price": null,
+   "extra": null,
+   "image": "https://img.sxodim.com/img/v2/posts/2026/12/01MAEP2VMT4H5SC681G30NRAMF.jpg/og.1200.c.6234e15cef5f64fd.jpg",
+   "deadline": null,
+   "id": "1d731b951c48",
+   "emoji": "🎭",
+   "tags": [
+    "#театр"
+   ],
+   "added": "2026-12-22",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=0+0+4+%D0%A2%D0%B5%D0%B0%D1%82%D1%80+%C2%AB%D3%A8%D0%BB%D1%96%D0%B0%D1%80%D0%B0%C2%BB+%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B0%D0%BA%D0%BB%D1%96+7+%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F+2027+%D0%B2+18%3A00%2C+%D2%9A%D0%B0%D0%BB%D0%B0%D0%BB%D1%8B%D2%9B+%D0%BC%D3%99%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%D1%82+%D1%81%D0%B0%D1%80%D0%B0%D0%B9%D1%8B%2C+%D0%91%D0%B0%D1%83%D1%8B%D1%80%D0%B6%D0%B0%D0%BD+%D0%9C%D0%BE%D0%BC%D1%8B%D1%88%D2%B1%D0%BB%D1%8B+%D0%BA%D3%A9%D1%88%D0%B5%D1%81%D1%96%2C+43&dates=20270207T130000Z%2F20270207T150000Z&details=https%3A%2F%2Fsxodim.com%2Fsemey%2Fevent%2Fliara-spektakli-semey&location=%D2%9A%D0%B0%D0%BB%D0%B0%D0%BB%D1%8B%D2%9B+%D0%BC%D3%99%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%D1%82+%D1%81%D0%B0%D1%80%D0%B0%D0%B9%D1%8B%2C+%D0%91%D0%B0%D1%83%D1%8B%D1%80%D0%B6%D0%B0%D0%BD+%D0%9C%D0%BE%D0%BC%D1%8B%D1%88%D2%B1%D0%BB%D1%8B+%D0%BA%D3%A9%D1%88%D0%B5%D1%81%D1%96%2C+43"
+  },
+  {
+   "title": "0 0 4 Концерты Абзал Утешов Семейде (28 ақпан) 28 февраля 2027 в 20:00, Қалалық мәдениет сарайы, Б. Момышұлы көшесі, 43",
+   "url": "https://sxodim.com/semey/event/abzal-uteshov-semeyde",
+   "source": "Sxodim",
+   "category": "другое",
+   "day": "2027-02-07",
+   "time": "18:00",
+   "place": "Қалалық мәдениет сарайы, Бауыржан Момышұлы көшесі, 43",
+   "price": null,
+   "extra": null,
+   "image": "https://img.sxodim.com/img/v2/posts/2026/12/01MAEE2CCVNTBM18JZBE2VVYG5.png/og.1200.c.7bda1b0f19c95f52.jpg",
+   "deadline": null,
+   "id": "327422d20b7d",
+   "emoji": "🎤",
+   "tags": [
+    "#концерт"
+   ],
+   "added": "2026-12-22",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=0+0+4+%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82%D1%8B+%D0%90%D0%B1%D0%B7%D0%B0%D0%BB+%D0%A3%D1%82%D0%B5%D1%88%D0%BE%D0%B2+%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%B4%D0%B5+%2828+%D0%B0%D2%9B%D0%BF%D0%B0%D0%BD%29+28+%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F+2027+%D0%B2+20%3A00%2C+%D2%9A%D0%B0%D0%BB%D0%B0%D0%BB%D1%8B%D2%9B+%D0%BC%D3%99%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%D1%82+%D1%81%D0%B0%D1%80%D0%B0%D0%B9%D1%8B%2C+%D0%91.+%D0%9C%D0%BE%D0%BC%D1%8B%D1%88%D2%B1%D0%BB%D1%8B+%D0%BA%D3%A9%D1%88%D0%B5%D1%81%D1%96%2C+43&dates=20270207T130000Z%2F20270207T150000Z&details=https%3A%2F%2Fsxodim.com%2Fsemey%2Fevent%2Fabzal-uteshov-semeyde&location=%D2%9A%D0%B0%D0%BB%D0%B0%D0%BB%D1%8B%D2%9B+%D0%BC%D3%99%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%D1%82+%D1%81%D0%B0%D1%80%D0%B0%D0%B9%D1%8B%2C+%D0%91%D0%B0%D1%83%D1%8B%D1%80%D0%B6%D0%B0%D0%BD+%D0%9C%D0%BE%D0%BC%D1%8B%D1%88%D2%B1%D0%BB%D1%8B+%D0%BA%D3%A9%D1%88%D0%B5%D1%81%D1%96%2C+43"
   },
   {
    "title": "Семейчанок приглашают на День открытых дверей в онкоцентр",
@@ -1588,6 +1646,26 @@
    "id": "fba0d52af0b9",
    "emoji": "🔸",
    "tags": [],
+   "added": "2026-12-22",
+   "calendar_url": null
+  },
+  {
+   "title": "Жаңа жылдық мереке күндері 100-ден астам қосымша әуе рейсі ашылады",
+   "url": "https://t.me/abaiaqparatkz/35413",
+   "source": "@abaiaqparatkz",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "39e4db5910ae",
+   "emoji": "🏙",
+   "tags": [
+    "#город"
+   ],
    "added": "2026-12-22",
    "calendar_url": null
   }

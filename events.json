@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T00:00+05:00",
+ "updated": "2026-12-24T07:02+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -1613,231 +1613,6 @@
  ],
  "films": [
   {
-   "title": "Дюна: Часть третья",
-   "url": "https://kz.kinoafisha.info/semey/movies/8376367/",
-   "first_day": null,
-   "release": "2026-12-17",
-   "genres": [
-    "приключения",
-    "боевик"
-   ],
-   "age": null
-  },
-  {
-   "title": "Билли и мир магии",
-   "url": "https://kz.kinoafisha.info/semey/movies/8385418/",
-   "first_day": null,
-   "release": null,
-   "genres": [
-    "приключения",
-    "анимация"
-   ],
-   "age": null
-  },
-  {
-   "title": "Айуандар",
-   "url": "https://kz.kinoafisha.info/semey/movies/8389748/",
-   "first_day": null,
-   "release": null,
-   "genres": [
-    "комедия"
-   ],
-   "age": null
-  },
-  {
-   "title": "Психолог",
-   "url": "https://kz.kinoafisha.info/semey/movies/8389502/",
-   "first_day": null,
-   "release": null,
-   "genres": [
-    "комедия"
-   ],
-   "age": null
-  },
-  {
-   "title": "Миллиард",
-   "url": "https://kz.kinoafisha.info/semey/movies/8389759/",
-   "first_day": null,
-   "release": null,
-   "genres": [
-    "комедия",
-    "драма"
-   ],
-   "age": null
-  },
-  {
-   "title": "Күлпәш",
-   "url": "https://kz.kinoafisha.info/semey/movies/8388986/",
-   "first_day": null,
-   "release": null,
-   "genres": [
-    "драма"
-   ],
-   "age": null
-  },
-  {
-   "title": "Знакомьтесь, Батыр",
-   "url": "https://kz.kinoafisha.info/semey/movies/8389757/",
-   "first_day": null,
-   "release": null,
-   "genres": [
-    "комедия"
-   ],
-   "age": null
-  },
-  {
-   "title": "Жестокая ночь 2",
-   "url": "https://kz.kinoafisha.info/semey/movies/8382076/",
-   "first_day": null,
-   "release": null,
-   "genres": [
-    "боевик",
-    "комедия"
-   ],
-   "age": null
-  },
-  {
-   "title": "Зима в Простоквашино",
-   "url": "https://kz.kinoafisha.info/semey/movies/8386399/",
-   "first_day": null,
-   "release": "2026-12-17",
-   "genres": [
-    "приключения",
-    "комедия"
-   ],
-   "age": null
-  },
-  {
-   "title": "Три кота. Дальние страны",
-   "url": "https://kz.kinoafisha.info/semey/movies/8385730/",
-   "first_day": null,
-   "release": null,
-   "genres": [
-    "приключения",
-    "анимация"
-   ],
-   "age": null
-  },
-  {
-   "title": "Призрачный солдат",
-   "url": "https://kz.kinoafisha.info/semey/movies/8384716/",
-   "first_day": null,
-   "release": null,
-   "genres": [
-    "боевик",
-    "драма"
-   ],
-   "age": null
-  },
-  {
-   "title": "Три богатыря и Гуси-Лебеди",
-   "url": "https://www.kinoafisha.info/movies/8385342/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "анимация",
-    "комедия"
-   ],
-   "age": null
-  },
-  {
-   "title": "Баста: Начало игры",
-   "url": "https://www.kinoafisha.info/movies/8385204/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "музыка",
-    "биография"
-   ],
-   "age": null
-  },
-  {
-   "title": "Прайм-тайм",
-   "url": "https://www.kinoafisha.info/movies/8386359/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "боевик",
-    "криминал"
-   ],
-   "age": null
-  },
-  {
-   "title": "Сказочные выходные",
-   "url": "https://www.kinoafisha.info/movies/8372987/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "семейный",
-    "комедия"
-   ],
-   "age": null
-  },
-  {
-   "title": "Вершина",
-   "url": "https://www.kinoafisha.info/movies/8380095/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "драма",
-    "триллер"
-   ],
-   "age": null
-  },
-  {
-   "title": "Дебют",
-   "url": "https://www.kinoafisha.info/movies/8380024/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "комедия",
-    "драма"
-   ],
-   "age": null
-  },
-  {
-   "title": "Падший",
-   "url": "https://www.kinoafisha.info/movies/8380326/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "триллер"
-   ],
-   "age": null
-  },
-  {
-   "title": "Последнее убийство мистера Рипли",
-   "url": "https://www.kinoafisha.info/movies/8380606/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "криминал",
-    "драма"
-   ],
-   "age": null
-  },
-  {
-   "title": "K-Indi Idol",
-   "url": "https://www.kinoafisha.info/movies/8389713/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "комедия",
-    "мелодрама"
-   ],
-   "age": null
-  },
-  {
-   "title": "Подъезд № 2",
-   "url": "https://www.kinoafisha.info/movies/8389846/",
-   "first_day": null,
-   "release": "2026-12-24",
-   "genres": [
-    "комедия"
-   ],
-   "age": null
-  },
-  {
    "title": "TheatreHD: Венская опера: Волшебная флейта",
    "url": "https://www.kinoafisha.info/movies/8388667/",
    "first_day": null,
@@ -1859,7 +1634,7 @@
    "age": null
   },
   {
-   "title": "Angry Birds 3: в кино",
+   "title": "Angry Birds 3 в кино",
    "url": "https://www.kinoafisha.info/movies/8377239/",
    "first_day": null,
    "release": "2026-12-31",
@@ -1892,6 +1667,17 @@
   {
    "title": "Чебурашка 3",
    "url": "https://www.kinoafisha.info/movies/8382941/",
+   "first_day": null,
+   "release": "2027-01-01",
+   "genres": [
+    "семейный",
+    "комедия"
+   ],
+   "age": null
+  },
+  {
+   "title": "Умка",
+   "url": "https://www.kinoafisha.info/movies/8380090/",
    "first_day": null,
    "release": "2027-01-01",
    "genres": [
@@ -1934,6 +1720,16 @@
    "age": null
   },
   {
+   "title": "Заклятие. Повелитель душ",
+   "url": "https://www.kinoafisha.info/movies/8382110/",
+   "first_day": null,
+   "release": "2027-01-07",
+   "genres": [
+    "ужасы"
+   ],
+   "age": null
+  },
+  {
    "title": "Над бездной",
    "url": "https://www.kinoafisha.info/movies/8373355/",
    "first_day": null,
@@ -1962,6 +1758,38 @@
    "genres": [
     "ужасы",
     "детектив"
+   ],
+   "age": null
+  },
+  {
+   "title": "Бункер",
+   "url": "https://www.kinoafisha.info/movies/8384370/",
+   "first_day": null,
+   "release": "2027-01-14",
+   "genres": [
+    "триллер"
+   ],
+   "age": null
+  },
+  {
+   "title": "Операция «Возмездие",
+   "url": "https://www.kinoafisha.info/movies/8386611/",
+   "first_day": null,
+   "release": "2027-01-14",
+   "genres": [
+    "боевик",
+    "триллер"
+   ],
+   "age": null
+  },
+  {
+   "title": "Дети из крови и костей",
+   "url": "https://www.kinoafisha.info/movies/8385729/",
+   "first_day": null,
+   "release": "2027-01-14",
+   "genres": [
+    "боевик",
+    "приключения"
    ],
    "age": null
   }

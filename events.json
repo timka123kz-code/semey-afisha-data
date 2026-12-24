@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T07:02+05:00",
+ "updated": "2026-12-24T19:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -1608,6 +1608,26 @@
     "#город"
    ],
    "added": "2026-12-23",
+   "calendar_url": null
+  },
+  {
+   "title": "Два миллиона тенге на бизнес: жительниц области Абай приглашают участвовать в конкурсе стартапов",
+   "url": "https://www.arnapress.kz/promyshlennost/242845-dva-milliona-tenge-na-biznes-zhitelnic-oblasti-abay-priglashayut-uchastvovat-v-konkurse-startapov",
+   "source": "Arnapress",
+   "category": "анонс",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://arnapress.kz/storage/articles/converted/17981070659303176_w.jpg",
+   "deadline": null,
+   "id": "85058d6a1508",
+   "emoji": "💻",
+   "tags": [
+    "#it"
+   ],
+   "added": "2026-12-24",
    "calendar_url": null
   }
  ],

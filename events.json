@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T07:01+05:00",
+ "updated": "2026-12-27T19:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -1628,6 +1628,27 @@
    "emoji": "🎤",
    "tags": [
     "#концерт"
+   ],
+   "added": "2026-12-27",
+   "calendar_url": null
+  },
+  {
+   "title": "В Семее в микрорайоне Карагайлы будет построен детский сад",
+   "url": "https://semeyinfo.kz/news/v-semee-v-mikrorajone-karagajly-budet-postroen-detskij-sad",
+   "source": "Semey Info",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "df52bf0163c7",
+   "emoji": "🏙",
+   "tags": [
+    "#город",
+    "#детям"
    ],
    "added": "2026-12-27",
    "calendar_url": null

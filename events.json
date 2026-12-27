@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T00:00+05:00",
+ "updated": "2026-12-27T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -1610,6 +1610,26 @@
     "#it"
    ],
    "added": "2026-12-24",
+   "calendar_url": null
+  },
+  {
+   "title": "Концерт и салют: где и во сколько пройдут главные новогодние гуляния в Семее",
+   "url": "https://www.arnapress.kz/kultura/242854-koncert-i-salyut-gde-i-vo-skolko-proydut-glavnye-novogodnie-gulyaniya-v-semee",
+   "source": "Arnapress",
+   "category": "анонс",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://arnapress.kz/storage/articles/converted/17982942342268176_w.jpg",
+   "deadline": null,
+   "id": "4410a1e895cb",
+   "emoji": "🎤",
+   "tags": [
+    "#концерт"
+   ],
+   "added": "2026-12-27",
    "calendar_url": null
   }
  ],

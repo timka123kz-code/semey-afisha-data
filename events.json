@@ -1,12 +1,51 @@
 {
  "version": 1,
- "updated": "2026-12-29T00:00+05:00",
+ "updated": "2026-12-29T19:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
   "channel": "https://t.me/semeyafisha"
  },
  "events": [
+  {
+   "title": "01:00 – мерекелік отшашу.",
+   "url": "https://t.me/semeyakimdigi/24021",
+   "source": "@semeyakimdigi",
+   "category": "анонс",
+   "day": "2026-12-31",
+   "time": "22:00",
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "0ea67975b117",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2026-12-29",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=01%3A00+%E2%80%93+%D0%BC%D0%B5%D1%80%D0%B5%D0%BA%D0%B5%D0%BB%D1%96%D0%BA+%D0%BE%D1%82%D1%88%D0%B0%D1%88%D1%83.&dates=20261231T170000Z%2F20261231T190000Z&details=https%3A%2F%2Ft.me%2Fsemeyakimdigi%2F24021&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
+  },
+  {
+   "title": "Мерекелік бағдарлама: 22:00–00:00 – концерттік бағдарлама, театрландырылған…",
+   "url": "https://t.me/semeyakimdigi/24022",
+   "source": "@semeyakimdigi",
+   "category": "анонс",
+   "day": "2026-12-31",
+   "time": "22:00",
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "55a123edc939",
+   "emoji": "🎤",
+   "tags": [
+    "#концерт",
+    "#театр"
+   ],
+   "added": "2026-12-29",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9C%D0%B5%D1%80%D0%B5%D0%BA%D0%B5%D0%BB%D1%96%D0%BA+%D0%B1%D0%B0%D2%93%D0%B4%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B0%3A+22%3A00%E2%80%9300%3A00+%E2%80%93+%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82%D1%82%D1%96%D0%BA+%D0%B1%D0%B0%D2%93%D0%B4%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B0%2C+%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%D1%80%D1%8B%D0%BB%D2%93%D0%B0%D0%BD%E2%80%A6&dates=20261231T170000Z%2F20261231T190000Z&details=https%3A%2F%2Ft.me%2Fsemeyakimdigi%2F24022&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
+  },
   {
    "title": "31 желтоқсанда сағат 23:00-де Республика алаңында жаңа жылдық концерт өтеді. Кеште театрландырылған қойылымдар…",
    "url": "https://t.me/abaiaqparatkz/35507",
@@ -1632,6 +1671,87 @@
     "#детям"
    ],
    "added": "2026-12-27",
+   "calendar_url": null
+  },
+  {
+   "title": "Заметные изменения коснулись и общественных пространств города. Обновлены аллея у мемориала «Сильнее смерти»…",
+   "url": "https://t.me/semeynewskzz/9943",
+   "source": "@semeynewskzz",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": "Для старшего поколения",
+   "image": "https://cdn4.telesco.pe/file/LciWBTabVhZ_u2At-L4OYM7ubTGiWgslv-aLQ30S_pu8CYTU_X6aIYkFu-_EG8CiZDnjnxt4bXgkt7XXEm4otV0D1cyNtq1AWNpdwVfQAaQkinIpJNYymGQU0uXKvqFwhowp6x9SN79VSfM3f_TzY0TTnHnPv6zJ6JRRTcqc2vlJgRAfmEfvQbC79p_nYQTDxF7D9aRWPI31JOyqOcIks8rpGf7xzU-E0rhhw_PwZe-LSvd99FmzvXD-XAWcC1DpIVMFPy7bEU38SGX3EWJ1z63zg9CwZo9v882bKtqXdIb2Nq6_UNGingxZm69Us_YR4Y42V6bb_8i-LRDZL_kfag.jpg",
+   "deadline": null,
+   "id": "b57fad279dbd",
+   "emoji": "🏙",
+   "tags": [
+    "#город",
+    "#старшим"
+   ],
+   "added": "2026-12-29",
+   "calendar_url": null
+  },
+  {
+   "title": "2027 жылы Қазақстанда робот шығаратын екі зауыт салынады",
+   "url": "https://t.me/abaiaqparatkz/35513",
+   "source": "@abaiaqparatkz",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "a88dbff55fe3",
+   "emoji": "🏙",
+   "tags": [
+    "#город",
+    "#it"
+   ],
+   "added": "2026-12-29",
+   "calendar_url": null
+  },
+  {
+   "title": "Семейде 32 шақырымдық жаңа айналма жол салу жоспарлануда",
+   "url": "https://t.me/abaiaqparatkz/35522",
+   "source": "@abaiaqparatkz",
+   "category": "анонс",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "009596160e2b",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2026-12-29",
+   "calendar_url": null
+  },
+  {
+   "title": "Семейде облыстық аурухана, балалар ауруханасы және оңалту орталығы салынады",
+   "url": "https://t.me/abaiaqparatkz/35523",
+   "source": "@abaiaqparatkz",
+   "category": "город",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": null,
+   "deadline": null,
+   "id": "a291609117c3",
+   "emoji": "🏙",
+   "tags": [
+    "#город",
+    "#детям"
+   ],
+   "added": "2026-12-29",
    "calendar_url": null
   }
  ],

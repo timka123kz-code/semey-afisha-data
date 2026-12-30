@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T19:01+05:00",
+ "updated": "2026-12-30T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -206,26 +206,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "В области Абай продолжается реализация крупных инфраструктурных и инвестиционных проектов. В регионе строятся мосты…",
-   "url": "https://t.me/semeynewskzz/9558",
-   "source": "@semeynewskzz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://cdn4.telesco.pe/file/S5WGZB3jjBbT9qpbbR59fddnpVBzhXj-TJFwS2Ac_Yc1T8b9ZFAGeHMBPzokT1snktJPKpRQpF_JDlZ05RJGQC9hSwD_08m75qn49AqZBGUZvmgKVzoWqM1ShIlMxfUFHOZOKXFYtOaYnq-esvHtb7ukBDZJpiG8VYAlDyj4pDOVDhfidLKyS_nParTREXhoa_Cplk1WOw1sFJvmFdlcsH6UBd2InpQhGHi3vlHVVjlqRWIBTgxL80WKp8CpOoluQaEtAt9w-A_gbRizdRW70H7QqGeA2Zr2CALTR8AiOCnVoft4H9MSr4DmnB7PXqDFVTejyhRJn96mgnLJad_gIg.jpg",
-   "deadline": null,
-   "id": "a4d3cfd7c8ec",
-   "emoji": "🏙",
-   "tags": [
-    "#город"
-   ],
-   "added": "2026-10-30",
    "calendar_url": null
   },
   {

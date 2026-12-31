@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T07:01+05:00",
+ "updated": "2026-12-31T07:02+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -206,27 +206,6 @@
     "#город"
    ],
    "added": "first",
-   "calendar_url": null
-  },
-  {
-   "title": "В новом административно-деловом центре города Семей в рамках акции «Абайға құрмет» продолжается строительство…",
-   "url": "https://t.me/semeynewskzz/9561",
-   "source": "@semeynewskzz",
-   "category": "город",
-   "day": null,
-   "time": null,
-   "place": null,
-   "price": null,
-   "extra": null,
-   "image": "https://cdn4.telesco.pe/file/dH9_x8TzRsaUzaO0blDRmVIVBMbyOhhNkIzIAXTMDc1yAnj2rv9vBy_YpsPzAqEjqYWQFtiEc9i81TsJ5C4bAWvZoZVZsj4yBGMJ27udTp3WPdqgIgMHnfm0RbcTuyT4LBkEtxQn-vkZHu-KhYDgiprxeHw61YKpW-bIRJmc6KA8hhXNC5INKQNLu3FhQeFZV2OhMIheU0-YTql-2Dc0vxCLA_lx8F22-_w24VsV5cpVIpEgocjGI9_Dp37f_Y-N1zGxEGKQjDf4Pd0vN4LEHWiFsGXyvCYWe_ovgllgOjf9BHZtpdBJAn4KgkfIfTlpeIDpTAqU9U-G56ara9qP-g.jpg",
-   "deadline": null,
-   "id": "f02b9b78639d",
-   "emoji": "🏙",
-   "tags": [
-    "#город",
-    "#акция"
-   ],
-   "added": "2026-10-31",
    "calendar_url": null
   },
   {
@@ -1733,61 +1712,27 @@
    ],
    "added": "2026-12-29",
    "calendar_url": null
+  },
+  {
+   "title": "Бексұлтан республикалық домбырашылар байқауында Гран-при иеленіп, «Ақбота» олимпиадасында екінші орын алған.",
+   "url": "https://t.me/abaiaqparatkz/35542",
+   "source": "@abaiaqparatkz",
+   "category": "анонс",
+   "day": null,
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://cdn4.telesco.pe/file/dqpdCPg6BvFuJ6W-vXyyB-67nVanTan6rQSAHgZ8MnQpD2BKVcJOe-WJfIaSfL3F6gkv9OfY1IrlhH90oxksfnC-wjKOG9tEFIXPlIdBzutZbY1S9we2v_dAzw3vyvHxmrkd-oYA8eYCL40L3a2XoZ8n1aIQUkNcSWfhzRaAP-haQcIIG2e_ktmPMW_EqpBjQZaKIEAnO8jSsYg-DNMRRNlytWs2s3el12PtPzHnBfu9HaxojbHhDkEJ3FC1XLmJaMztVJ9GDxWZr87aNnNLvi2ZeX5qZ19vludHq5d_01_ok0XN_Ik35A7qk7qDsHPGg5roB2avM_9wds-IDUr-Qg.jpg",
+   "deadline": null,
+   "id": "8cd7b7b22044",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2026-12-31",
+   "calendar_url": null
   }
  ],
  "films": [
-  {
-   "title": "TheatreHD: Венская опера: Волшебная флейта",
-   "url": "https://www.kinoafisha.info/movies/8388667/",
-   "first_day": null,
-   "release": "2026-12-27",
-   "genres": [
-    "опера"
-   ],
-   "age": null
-  },
-  {
-   "title": "Джуманджи: Великий побег",
-   "url": "https://www.kinoafisha.info/movies/8379806/",
-   "first_day": null,
-   "release": "2026-12-31",
-   "genres": [
-    "боевик",
-    "приключения"
-   ],
-   "age": null
-  },
-  {
-   "title": "Angry Birds 3 в кино",
-   "url": "https://www.kinoafisha.info/movies/8377239/",
-   "first_day": null,
-   "release": "2026-12-31",
-   "genres": [
-    "боевик",
-    "приключения"
-   ],
-   "age": null
-  },
-  {
-   "title": "Дом-клетка. Спуск к дьяволу",
-   "url": "https://www.kinoafisha.info/movies/8387714/",
-   "first_day": null,
-   "release": "2026-12-31",
-   "genres": [
-    "ужасы"
-   ],
-   "age": null
-  },
-  {
-   "title": "Айыптама",
-   "url": "https://www.kinoafisha.info/movies/8389903/",
-   "first_day": null,
-   "release": "2026-12-31",
-   "genres": [
-    "комедия"
-   ],
-   "age": null
-  },
   {
    "title": "Чебурашка 3",
    "url": "https://www.kinoafisha.info/movies/8382941/",
@@ -1854,6 +1799,16 @@
    "age": null
   },
   {
+   "title": "Оборотень",
+   "url": "https://www.kinoafisha.info/movies/8380539/",
+   "first_day": null,
+   "release": "2027-01-07",
+   "genres": [
+    "ужасы"
+   ],
+   "age": null
+  },
+  {
    "title": "Над бездной",
    "url": "https://www.kinoafisha.info/movies/8373355/",
    "first_day": null,
@@ -1861,16 +1816,6 @@
    "genres": [
     "боевик",
     "триллер"
-   ],
-   "age": null
-  },
-  {
-   "title": "Оборотень",
-   "url": "https://www.kinoafisha.info/movies/8380539/",
-   "first_day": null,
-   "release": "2027-01-07",
-   "genres": [
-    "ужасы"
    ],
    "age": null
   },
@@ -1886,12 +1831,24 @@
    "age": null
   },
   {
+   "title": "5 сантиметров в секунду",
+   "url": "https://www.kinoafisha.info/movies/8389209/",
+   "first_day": null,
+   "release": "2027-01-14",
+   "genres": [
+    "драма",
+    "мелодрама"
+   ],
+   "age": null
+  },
+  {
    "title": "Бункер",
    "url": "https://www.kinoafisha.info/movies/8384370/",
    "first_day": null,
    "release": "2027-01-14",
    "genres": [
-    "триллер"
+    "триллер",
+    "драма"
    ],
    "age": null
   },
@@ -1914,6 +1871,71 @@
    "genres": [
     "боевик",
     "приключения"
+   ],
+   "age": null
+  },
+  {
+   "title": "Искусственный интеллект",
+   "url": "https://www.kinoafisha.info/movies/8382432/",
+   "first_day": null,
+   "release": "2027-01-21",
+   "genres": [
+    "комедия",
+    "драма"
+   ],
+   "age": null
+  },
+  {
+   "title": "Снежная восьмерка",
+   "url": "https://www.kinoafisha.info/movies/8384767/",
+   "first_day": null,
+   "release": "2027-01-21",
+   "genres": [
+    "семейный",
+    "приключения"
+   ],
+   "age": null
+  },
+  {
+   "title": "Пчеловод 2",
+   "url": "https://www.kinoafisha.info/movies/8380923/",
+   "first_day": null,
+   "release": "2027-01-21",
+   "genres": [
+    "боевик",
+    "триллер"
+   ],
+   "age": null
+  },
+  {
+   "title": "Остров пауков",
+   "url": "https://www.kinoafisha.info/movies/8387556/",
+   "first_day": null,
+   "release": "2027-01-21",
+   "genres": [
+    "комедия",
+    "ужасы"
+   ],
+   "age": null
+  },
+  {
+   "title": "Окулус. Чёрное зеркало",
+   "url": "https://www.kinoafisha.info/movies/8389240/",
+   "first_day": null,
+   "release": "2027-01-21",
+   "genres": [
+    "ужасы"
+   ],
+   "age": null
+  },
+  {
+   "title": "Неудержимая",
+   "url": "https://www.kinoafisha.info/movies/8390012/",
+   "first_day": null,
+   "release": "2027-01-21",
+   "genres": [
+    "анимация",
+    "боевик"
    ],
    "age": null
   }

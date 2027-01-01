@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T00:00+05:00",
+ "updated": "2027-01-01T07:01+05:00",
  "city": "Семей",
  "links": {
   "bot": "https://t.me/Semeyday_bot?start=add",
@@ -66,6 +66,24 @@
    ],
    "added": "2026-12-22",
    "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=0+0+4+%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82%D1%8B+%D0%90%D0%B1%D0%B7%D0%B0%D0%BB+%D0%A3%D1%82%D0%B5%D1%88%D0%BE%D0%B2+%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%B4%D0%B5+%2828+%D0%B0%D2%9B%D0%BF%D0%B0%D0%BD%29+28+%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F+2027+%D0%B2+20%3A00%2C+%D2%9A%D0%B0%D0%BB%D0%B0%D0%BB%D1%8B%D2%9B+%D0%BC%D3%99%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%D1%82+%D1%81%D0%B0%D1%80%D0%B0%D0%B9%D1%8B%2C+%D0%91.+%D0%9C%D0%BE%D0%BC%D1%8B%D1%88%D2%B1%D0%BB%D1%8B+%D0%BA%D3%A9%D1%88%D0%B5%D1%81%D1%96%2C+43&dates=20270207T130000Z%2F20270207T150000Z&details=https%3A%2F%2Fsxodim.com%2Fsemey%2Fevent%2Fabzal-uteshov-semeyde&location=%D2%9A%D0%B0%D0%BB%D0%B0%D0%BB%D1%8B%D2%9B+%D0%BC%D3%99%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%D1%82+%D1%81%D0%B0%D1%80%D0%B0%D0%B9%D1%8B%2C+%D0%91%D0%B0%D1%83%D1%8B%D1%80%D0%B6%D0%B0%D0%BD+%D0%9C%D0%BE%D0%BC%D1%8B%D1%88%D2%B1%D0%BB%D1%8B+%D0%BA%D3%A9%D1%88%D0%B5%D1%81%D1%96%2C+43"
+  },
+  {
+   "title": "Праздничное мероприятие пройдёт на площади Республики в микрорайоне Карагайлы. Начало - в 17:00.⁣",
+   "url": "https://t.me/gorodsemey/1058",
+   "source": "@gorodsemey",
+   "category": "анонс",
+   "day": "2027-12-23",
+   "time": null,
+   "place": null,
+   "price": null,
+   "extra": null,
+   "image": "https://cdn4.telesco.pe/file/qlHZqZkAq8ySyLQaxZXwxeNCXamMXWRVEBuHRBe4jUtLAAEF4JxlXw5inH0KHmeN8V-IxcPYq-6eCLk_pwV85vLaYy5A8yZUR4wtqGgXptX5DNvP8fPDWyHom_qiGOQEoKD_XNK8PZmJC28d5z3azVUIccsBouk6svS2-5jRIr78h-3Iwhz-2I4EO5aKfwFsCz6xll4qo4ouHyf9O0brL99kpQQlxIW4e7_qPPkJrXM42PXQdH9Sv3yGtPpcmMQiB5NdIuu75g2k211UDMZZVPze4lASFrpoL9W6t1gHPEEzuAaNQanAnTXkZmfSGxyo9z2X7-BLzHLUuZTIdaZW1w.jpg",
+   "deadline": null,
+   "id": "39472c13fb7b",
+   "emoji": "🔸",
+   "tags": [],
+   "added": "2027-01-01",
+   "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9F%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D1%87%D0%BD%D0%BE%D0%B5+%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5+%D0%BF%D1%80%D0%BE%D0%B9%D0%B4%D1%91%D1%82+%D0%BD%D0%B0+%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8+%D0%B2+%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5+%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%B9%D0%BB%D1%8B.+%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE+-+%D0%B2+17%3A00.%E2%81%A3&dates=20271223%2F20271224&details=https%3A%2F%2Ft.me%2Fgorodsemey%2F1058&location=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
   },
   {
    "title": "Семейчанок приглашают на День открытых дверей в онкоцентр",
